@@ -1,0 +1,3 @@
+Sitemap: https://vmenterprisescaffolding.in/sitemap.xml
+User-agent: *
+Allow: /

@@ -4,37 +4,38 @@ import { useEffect, useState } from "react";
 
 export default function Testimonials() {
     const testimonials = [
-        {
-            id: 1,
-            text: "The best scaffolding rental service in Gujarat — offering quality materials, fair pricing, and outstanding customer support. They’re our first choice for every project.",
-            name: "ITD Cementation India Limited",
-            location: ""
-        },
-        {
-            id: 2,
-            text: "Vm Enterprise provided exactly what we needed for our industrial project. Excellent quality and professional service throughout.",
-            name: "ANANT ENGINEERING SOLUTIONS",
-            location: "Mundra"
-        },
-        {
-            id: 3,
-            text: "Outstanding service! Their scaffolding materials helped us complete our construction project safely and efficiently. The team is very professional.",
-            name: "NK INFRATECH",
-            location: "Gandhidham"
-        },
-        {
-            id: 4,
-            text: "Best scaffolding rental service in Gujarat. Quality materials, competitive prices, and excellent customer support. We use them for all our projects.",
-            name: "JAY AMBEY ENERGY SOLUTIONS PRIVATE LIMITED",
-            location: ""
-        },
-        {
-            id: 5,
-            text: "Reliable, professional, and affordable — Vm Enterprise is our trusted partner for scaffolding needs, always delivering without disappointment.",
-            name: "Sonu Infratech Limited",
-            location: "Jamnagar"
-        }
-    ];
+  {
+    id: 1,
+    text: "The best scaffolding rental service in Mundra, Gujarat — offering durable materials, fair pricing, and excellent customer support. VM Enterprise is always our first choice for construction projects.",
+    name: "ITD Cementation India Limited",
+    location: "Mundra, Gujarat"
+  },
+  {
+    id: 2,
+    text: "VM Enterprise provided exactly what we needed for our industrial scaffolding project in Mundra. High-quality equipment and professional service throughout the rental process.",
+    name: "ANANT ENGINEERING SOLUTIONS",
+    location: "Mundra, Gujarat"
+  },
+  {
+    id: 3,
+    text: "Outstanding scaffolding rental service! Their materials helped us complete our construction project in Gandhidham safely and on time. The team is highly professional and reliable.",
+    name: "NK INFRATECH",
+    location: "Gandhidham, Gujarat"
+  },
+  {
+    id: 4,
+    text: "One of the best scaffolding rental providers in Gujarat. VM Enterprise offers quality materials, competitive rental prices, and dependable customer support — we trust them for every project.",
+    name: "JAY AMBEY ENERGY SOLUTIONS PRIVATE LIMITED",
+    location: "Gujarat"
+  },
+  {
+    id: 5,
+    text: "Reliable, affordable, and professional — VM Enterprise is our go-to scaffolding rental company in Jamnagar. They always deliver quality scaffolding equipment on time.",
+    name: "Sonu Infratech Limited",
+    location: "Jamnagar, Gujarat"
+  }
+];
+
 
     const [currentIndex, setCurrentIndex] = useState(0);
     const [isAnimating, setIsAnimating] = useState(false);

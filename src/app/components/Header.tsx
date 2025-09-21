@@ -35,31 +35,25 @@ export default function Header() {
                         <div className="ml-10 flex items-baseline space-x-8">
                             <Link
                                 href="/"
-                                className="text-blue-500 hover:text-blue-400 px-3 py-2 rounded-md text-sm font-bold transition-colors duration-200"
+                                className="text-blue-500 hover:text-blue-400 px-3 py-2 rounded-md text-xl font-bold transition-colors duration-200"
                             >
                                 Home
                             </Link>
                             <Link
                                 href="/about"
-                                className="text-white hover:text-gray-300 px-3 py-2 rounded-md text-sm font-bold transition-colors duration-200"
+                                className="text-white hover:text-gray-300 px-3 py-2 rounded-md text-xl font-bold transition-colors duration-200"
                             >
                                 About Us
-                            </Link>
-                            <Link
-                                href="/"
-                                className="text-white hover:text-gray-300 px-3 py-2 rounded-md text-sm font-bold transition-colors duration-200"
-                            >
-                                VM Enterprise Scaffolding
-                            </Link>
+                            </Link>                           
                             <Link
                                 href="/scaffolding-erection-work"
-                                className="text-white hover:text-gray-300 px-3 py-2 rounded-md text-sm font-bold transition-colors duration-200"
+                                className="text-white hover:text-gray-300 px-3 py-2 rounded-md text-xl font-bold transition-colors duration-200"
                             >
                                 Scaffolding Erection work
                             </Link>
                             <Link
                                 href="/gallery"
-                                className="text-white hover:text-gray-300 px-3 py-2 rounded-md text-sm font-bold transition-colors duration-200"
+                                className="text-white hover:text-gray-300 px-3 py-2 rounded-md text-xl font-bold transition-colors duration-200"
                             >
                                 Our Gallery
                             </Link>
@@ -113,14 +107,7 @@ export default function Header() {
                                 onClick={() => setIsMenuOpen(false)}
                             >
                                 About Us
-                            </Link>
-                            <Link
-                                href="/"
-                                className="text-white hover:text-gray-300 block px-3 py-2 rounded-md text-base font-bold uppercase"
-                                onClick={() => setIsMenuOpen(false)}
-                            >
-                                VM Enterprise Scaffolding
-                            </Link>
+                            </Link>                           
                             <Link
                                 href="/scaffolding-erection-work"
                                 className="text-white hover:text-gray-300 block px-3 py-2 rounded-md text-base font-bold uppercase"

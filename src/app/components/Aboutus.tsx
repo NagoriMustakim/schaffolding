@@ -28,24 +28,40 @@ export default function AboutUs() {
           {/* Content Section */}
           <div className="space-y-6">
             <div className="inline-block">
-              <Link href="/about" className="px-4 py-2 rounded-lg text-sm font-semibold uppercase tracking-wide text-blue-400 bg-blue-500/15 border border-blue-400/30 backdrop-blur">
+              <Link
+                href="/about"
+                className="px-4 py-2 rounded-lg text-sm font-semibold uppercase tracking-wide text-blue-400 bg-blue-500/15 border border-blue-400/30 backdrop-blur"
+              >
                 About Us
               </Link>
             </div>
 
             <h2 className="text-2xl lg:text-4xl xl:text-5xl font-bold text-white leading-tight">
-              7+ Years Of Expertise In Scaffolding Rental Services
+              7+ Years of Expertise in Scaffolding Rental Services in Mundra,
+              Gujarat
             </h2>
 
             <p className="text-gray-300 text-lg leading-relaxed">
-            Vm Enterprise stands as a trusted provider of scaffolding rental solutions in Mundra, Gujarat, delivering top-grade materials and reliable services to meet diverse construction requirements. Backed by extensive experience and a loyal customer base, we are recognized for prioritizing safety and ensuring projects are completed on time.
+              VM Enterprise is a leading scaffolding rental company in Mundra,
+              Gujarat, providing high-quality scaffolding materials and reliable
+              rental services for construction, maintenance, and industrial
+              projects. With years of expertise and a trusted customer base, we
+              are recognized for our commitment to safety, timely delivery, and
+              cost-effective scaffolding solutions tailored to local contractors
+              and builders in Mundra.
             </p>
 
             <div className="relative p-6 rounded-lg border-l-4 border-blue-500 bg-white/5">
               <div className="relative z-10">
-                <h3 className="text-blue-400 font-semibold text-lg mb-2">Our Mission</h3>
+                <h3 className="text-blue-400 font-semibold text-lg mb-2">
+                  Our Mission
+                </h3>
                 <p className="text-gray-300 italic">
-                  Our mission is to deliver safe, reliable, and budget-friendly scaffolding rental solutions, serving contractors, builders, and industrial clients throughout Gujarat with efficiency and professionalism.
+                  Our mission is to provide safe, reliable, and budget-friendly
+                  scaffolding rental services in Mundra and across Gujarat. We
+                  strive to serve contractors, builders, and industrial clients
+                  with top-quality scaffolding solutions, ensuring efficiency,
+                  professionalism, and timely project completion.
                 </p>
               </div>
               <div className="absolute top-2 right-4 text-white/20 text-8xl font-serif select-none">
@@ -53,9 +69,9 @@ export default function AboutUs() {
               </div>
             </div>
             <Link href="/about">
-            <button className="bg-gradient-to-r from-blue-500 to-emerald-600 hover:from-blue-600 hover:to-emerald-700 text-white font-semibold py-3 px-8 rounded-lg transition-colors duration-300 uppercase tracking-wide">
-              More About Us
-            </button>
+              <button className="bg-gradient-to-r from-blue-500 to-emerald-600 hover:from-blue-600 hover:to-emerald-700 text-white font-semibold py-3 px-8 rounded-lg transition-colors duration-300 uppercase tracking-wide">
+                More About Us
+              </button>
             </Link>
           </div>
         </div>
